@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل التعامل مع التسمم الكيميائي - صيدلية الشاذلي</title>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        shazly: {
+                            DEFAULT: 'rgb(4, 200, 207)',
+                            dark: '#039fa6',
+                            light: 'rgba(4, 200, 207, 0.15)',
+                            glow: 'rgba(4, 200, 207, 0.4)'
+                        },
+                        danger: '#ef4444',
+                        warning: '#f59e0b',
+                        success: '#10b981'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Premium Styles */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%);
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+        
+        /* Shazly Glow Effect */
+        .shazly-glow {
+            box-shadow: 0 0 20px rgba(4, 200, 207, 0.35);
+        }
+        
+        .shazly-text-glow {
+            text-shadow: 0 0 10px rgba(4, 200, 207, 0.5);
+        }
+
+        /* Glassmorphism utility */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(4, 200, 207, 0.15);
+        }
+
+        .glass-card-danger {
+            background: rgba(239, 68, 68, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(239, 68, 68, 0.2);
+        }
+
+        .glass-card-success {
+            background: rgba(16, 185, 129, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        /* Standard custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #020617;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgb(4, 200, 207);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #039fa6;
+        }
+
+        /* Pulsing and float animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative antialiased leading-relaxed pb-16">
+
+    <!-- Background Decor (Glowing Orbs) -->
+    <div class="absolute top-10 right-10 w-72 h-72 bg-shazly/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-40 left-10 w-96 h-96 bg-emerald-500/10 rounded-full blur-[150px] pointer-events-none"></div>
+
+    <!-- Main Navigation Bar -->
+    <header class="sticky top-0 z-50 glass-card border-b border-shazly/10 px-4 py-3 md:px-8 mb-6">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-shazly/10 border border-shazly flex items-center justify-center shazly-glow text-shazly text-2xl float-animation">
+                    <i class="fa-solid fa-prescription-bottle-medical"></i>
+                </div>
+                <div>
+                    <h1 class="font-tajawal font-black text-xl tracking-tight text-white flex items-center gap-2">
+                        صيدلية <span class="text-shazly shazly-text-glow">الشاذلي</span>
+                    </h1>
+                    <span class="text-xs text-slate-400 block -mt-1 font-semibold">رعايتكم الطبية هي غايتنا الأولى</span>
+                </div>
+            </div>
+            
+            <a href="https://wa.me/201273457773?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%B7%D8%A8%D9%8A%D8%A9%20%D8%B9%D8%A7%D8%AC%D9%84%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%85%D8%B5" 
+               target="_blank" 
+               class="hidden md:flex items-center gap-2 bg-shazly hover:bg-shazly-dark text-slate-950 font-bold px-4 py-2 rounded-lg transition-all duration-300 transform hover:scale-105 active:scale-95 text-sm cursor-pointer shadow-lg shadow-shazly/20">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>استشارة صيدلانية فورية</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero / Title Section -->
+    <main class="max-w-5xl mx-auto px-4">
+        <section class="text-center py-8 relative">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-red-500/15 border border-red-500/30 text-red-400 mb-4 tracking-wide uppercase">
+                <i class="fa-solid fa-circle-exclamation animate-pulse"></i> دليل طبي استرشادي عاجل للحالات الطارئة
+            </span>
+            <h2 class="text-3xl md:text-5xl font-extrabold font-tajawal text-slate-100 leading-tight mb-4">
+                كيف تتصرف فوراً عند التعرض <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-shazly to-teal-300 font-black">للتسمم الكيميائي المنزلي؟</span>
+            </h2>
+            <p class="text-slate-300 text-sm md:text-lg max-w-2xl mx-auto leading-relaxed">
+                خطوات علمية سريعة ومبسطة صممتها <span class="text-shazly font-bold">صيدلية الشاذلي</span> لحماية أفراد عائلتك وإنقاذ الأرواح قبل نقل المصاب إلى أقرب مركز سموم طبي.
+            </p>
+        </section>
+
+        <!-- Interactive Helper Center -->
+        <section class="my-8">
+            <div class="glass-card rounded-2xl p-6 md:p-8 relative overflow-hidden border-t-4 border-t-shazly">
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-6 pb-6 border-b border-slate-800">
+                    <div>
+                        <h3 class="text-xl font-bold font-tajawal text-shazly flex items-center gap-2">
+                            <i class="fa-solid fa-kit-medical text-2xl"></i> مساعد الطوارئ التفاعلي السريع
+                        </h3>
+                        <p class="text-slate-400 text-xs mt-1">اختر طريقة تعرض المصاب للمادة الكيميائية للحصول على الإجراء الطبي الصحيح فوراً:</p>
+                    </div>
+                    <!-- Direct Emergency Poison Numbers -->
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-red-950/50 border border-red-700/50 text-red-400 text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+                            <i class="fa-solid fa-phone-volume animate-bounce"></i> مركز سموم الدمرداش: 0226835010
+                        </span>
+                        <span class="bg-red-950/50 border border-red-700/50 text-red-400 text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
+                            <i class="fa-solid fa-phone-volume animate-bounce"></i> مركز سموم القصر العيني: 0223643129
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tabs (Buttons) for Exposure Methods -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+                    <button onclick="switchTab('swallow')" id="tab-swallow" class="tab-btn active flex flex-col items-center justify-center p-4 rounded-xl border transition-all duration-300 cursor-pointer bg-shazly/10 border-shazly text-shazly font-bold">
+                        <i class="fa-solid fa-circle-arrow-down text-2xl mb-2"></i>
+                        <span class="text-xs md:text-sm">ابتلاع كيميائي (بلع)</span>
+                    </button>
+                    <button onclick="switchTab('skin')" id="tab-skin" class="tab-btn flex flex-col items-center justify-center p-4 rounded-xl border border-slate-800 bg-slate-900/40 text-slate-400 hover:border-slate-700 hover:text-white transition-all duration-300 cursor-pointer font-semibold">
+                        <i class="fa-solid fa-hand-holding-droplet text-2xl mb-2"></i>
+                        <span class="text-xs md:text-sm">ملامسة الجلد</span>
+                    </button>
+                    <button onclick="switchTab('inhale')" id="tab-inhale" class="tab-btn flex flex-col items-center justify-center p-4 rounded-xl border border-slate-800 bg-slate-900/40 text-slate-400 hover:border-slate-700 hover:text-white transition-all duration-300 cursor-pointer font-semibold">
+                        <i class="fa-solid fa-wind text-2xl mb-2"></i>
+                        <span class="text-xs md:text-sm">استنشاق الغازات</span>
+                    </button>
+                    <button onclick="switchTab('eye')" id="tab-eye" class="tab-btn flex flex-col items-center justify-center p-4 rounded-xl border border-slate-800 bg-slate-900/40 text-slate-400 hover:border-slate-700 hover:text-white transition-all duration-300 cursor-pointer font-semibold">
+                        <i class="fa-solid fa-eye text-2xl mb-2"></i>
+                        <span class="text-xs md:text-sm">دخول مادة بالعين</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Content Display Panel -->
+                <div class="relative transition-all duration-500">
+                    
+                    <!-- TAB 1 CONTENT: Swallowing Corrosives / Chemicals -->
+                    <div id="content-swallow" class="tab-content block space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- DO NOT DO Section -->
+                            <div class="glass-card-danger rounded-xl p-5 border-l-4 border-l-danger">
+                                <h4 class="text-danger font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-xmark text-xl"></i> لا تفعل هذا أبداً! (خطأ شائع وقاتل)
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تجبر المصاب على التقيؤ (الترجيع):</strong> خاصة إذا كانت المادة كاوية كالفلاش، ماء النار، أو المنظفات. التقيؤ سيتسبب بحروق مضاعفة للمريء والحنجرة والبلعوم وربما انسداد المجرى الهوائي.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تعطِ أحماضاً لمعادلة القلويات (أو العكس):</strong> مثل شرب الخل لمعادلة الكلور. التفاعل الكيميائي الداخلي ينتج عنه حرارة شديدة تؤدي لتفجير جدار المعدة!</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تعطه الحليب أو الفحم النشط دون مشورة طبية:</strong> فالحليب قد يعجل بامتصاص بعض السموم القابلة للذوبان في الدهون.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- DO Section -->
+                            <div class="glass-card-success rounded-xl p-5 border-l-4 border-l-success">
+                                <h4 class="text-success font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-xl"></i> ما يجب عليك فعله فوراً:
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>إفراغ الفم:</strong> قم بإزالة أي بقايا من المادة الكيميائية من فم المصاب فوراً باستخدام قطعة قماش رطبة نظيفة.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>مضمضة الفم بالماء:</strong> دع المصاب يتمضمض جيداً عدة مرات بماء بارد ويبصقه.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>تحديد اسم العبوة والتحرك فوراً:</strong> خذ العبوة الكيميائية التي شرب منها المصاب وتوجه فوراً إلى أقرب مركز سموم دون تأخير.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2 CONTENT: Skin Chemical Burns -->
+                    <div id="content-skin" class="tab-content hidden space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- DO NOT DO Section -->
+                            <div class="glass-card-danger rounded-xl p-5 border-l-4 border-l-danger">
+                                <h4 class="text-danger font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-xmark text-xl"></i> تحذيرات طبية عاجلة (الجلد)
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تضع معجون الأسنان أو الزبدة:</strong> تمنع هذه المواد خروج الحرارة من الحروق الكيميائية وتتسبب بالتهابات بكتيرية خطيرة للغاية.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تنزع الملابس الملتصقة بعنف:</strong> إذا كانت الملابس محترقة وملتصقة بالجلد تماماً، لا تسحبها بعنف بل قص ما حولها بلطف حتى لا تنزع الجلد معها.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- DO Section -->
+                            <div class="glass-card-success rounded-xl p-5 border-l-4 border-l-success">
+                                <h4 class="text-success font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-xl"></i> الإجراءات السليمة (الجلد):
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>الغسيل بالماء الجاري (الوفير):</strong> ضع المنطقة المصابة تحت ماء صنبور فاتر وجاري لمدة لا تقل عن 15 إلى 20 دقيقة كاملة لإزاحة بقايا المواد الكيماوية تماماً.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>إزالة الملابس بلطف:</strong> أثناء غمر الجسم بالماء، تخلص من الملابس والأحذية أو الساعات الملوثة بالكامل لحصر المنطقة المصابة.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>تغطية خفيفة:</strong> قم بتغطية الحرق الكيميائي بشاش طبي نظيف ورطب برفق، وتوجه للطبيب لتقييم عمق الحرق.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 3 CONTENT: Inhalation of toxic gases -->
+                    <div id="content-inhale" class="tab-content hidden space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- DO NOT DO Section -->
+                            <div class="glass-card-danger rounded-xl p-5 border-l-4 border-l-danger">
+                                <h4 class="text-danger font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-xmark text-xl"></i> محاذير قاتلة عند الاستنشاق
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تدخل لإنقاذ مصاب دون حماية نفسك:</strong> في حالات تسرب أول أكسيد الكربون أو غاز الفوسفور، لا تقتحم الغرفة المغلقة بدون كمامة واقية أو كتم النفس حتى لا تقع مصاباً ثانياً.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>لا تستخف بنوبة السعال البسيطة:</strong> بعض الغازات تسبب تورماً رئوياً حاداً يظهر بعد ساعات من التعرض (Delayed Pulmonary Edema).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- DO Section -->
+                            <div class="glass-card-success rounded-xl p-5 border-l-4 border-l-success">
+                                <h4 class="text-success font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-xl"></i> الإسعاف السليم للاستنشاق:
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>الهواء النقي فوراً:</strong> انقل المصاب فوراً إلى الهواء الطلق خارج المنزل أو البيئة الملوثة بالغاز أو الدخان.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>تسهيل التنفس:</strong> فك أو أرخ الملابس الضيقة حول الرقبة والصدر لمساعدة الرئتين على التمدد والتهوية بشكل مريح.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>الإنعاش القلبي الرئوي (CPR):</strong> إذا توقف تنفس المصاب أو نبضه، ابدأ فوراً بالإنعاش القلبي إن كنت مدرباً واتصل بالإسعاف (123).</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 4 CONTENT: Eye Contamination -->
+                    <div id="content-eye" class="tab-content hidden space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- DO NOT DO Section -->
+                            <div class="glass-card-danger rounded-xl p-5 border-l-4 border-l-danger">
+                                <h4 class="text-danger font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-xmark text-xl"></i> محاذير شديدة الخطورة على العين
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>ممنوع فرك أو فرط العين نهائياً:</strong> فرك العين يحرك جزيئات المادة الكاوية مسبباً خدش أو تلف دائم في القرنية.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-xmark text-danger mt-1 text-xs"></i>
+                                        <span><strong>ممنوع وضع أي قطرات أو مرهم عشوائي:</strong> تجنب القطرات الشائعة دون استشارة الطبيب لتجنب حدوث تفاعلات مدمرة لقرنية العين.</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- DO Section -->
+                            <div class="glass-card-success rounded-xl p-5 border-l-4 border-l-success">
+                                <h4 class="text-success font-bold text-lg mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-xl"></i> غسيل العين الطارئ:
+                                </h4>
+                                <ul class="space-y-3 text-slate-300 text-sm">
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>الغسيل بالماء المستمر:</strong> افتح جفني المصاب بلطف بأصابعك وصُبَّ الماء الجاري الفاتر بهدوء شديد من الزاوية الداخلية للعين (بجانب الأنف) إلى الخارج لمدة 15 دقيقة على الأقل لضمان خروج الكيماويات تماماً.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>نزع العدسات اللاصقة:</strong> إذا كان المصاب يرتدي عدسات لاصقة، فقم بنزعها فوراً أثناء عملية الغسيل ولا تنتظر إزالتها لاحقاً.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-check text-success mt-1 text-xs"></i>
+                                        <span><strong>التغطية والنقل:</strong> بعد الغسيل المستمر، غطِّ العين برفق بقطعة شاش نظيفة أو منديل ورقي معقم، وتوجه لأقرب طبيب عيون فوراً.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Post-Treatment Action & Recovery -->
+        <section class="my-12">
+            <h3 class="text-2xl font-bold font-tajawal text-center text-white mb-2">
+                ماذا تفعل <span class="text-emerald-400">بعد تماثل المصاب للشفاء</span> والخروج من المستشفى؟
+            </h3>
+            <p class="text-slate-400 text-center text-sm max-w-xl mx-auto mb-8">
+                تتطلب مرحلة النقاهة بعد التسمم الكيميائي رعاية خاصة للتخلص التام من الآثار الجانبية للسموم على الكبد والكلى والجهاز الهضمي:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Nutritional & Gastric Care -->
+                <div class="glass-card rounded-xl p-6 relative border-t-2 border-t-emerald-400">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-bowl-food"></i>
+                    </div>
+                    <h4 class="text-lg font-bold font-tajawal text-slate-100 mb-2">إراحة الجهاز الهضمي والغذائي</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        إذا تم ابتلاع مادة كيميائية، ينصح بتناول أطعمة لينة ومهروسة (كالموز، الشوفان، الزبادي) وتجنب الأطعمة الحارة، الدهنية، أو الحمضية التي قد تثير بطانة المعدة والمريء المتهيجة لعدة أيام بعد الشفاء.
+                    </p>
+                </div>
+
+                <!-- Card 2: Hydration & Detoxification -->
+                <div class="glass-card rounded-xl p-6 relative border-t-2 border-t-emerald-400">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h4 class="text-lg font-bold font-tajawal text-slate-100 mb-2">تنشيط وظائف تصفية السموم</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        شرب كميات وفيرة جداً من المياه النقية لمساعدة الكلى والكبد على التخلص السريع والكامل من نواتج ومتبقيات المواد السامة وعلاجاتها الطبية التي تم تناولها بالمستشفى كالفحم النشط أو الترياقات.
+                    </p>
+                </div>
+
+                <!-- Card 3: Clinical Follow-up -->
+                <div class="glass-card rounded-xl p-6 relative border-t-2 border-t-emerald-400">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-file-medical"></i>
+                    </div>
+                    <h4 class="text-lg font-bold font-tajawal text-slate-100 mb-2">المتابعة الطبية والفحوصات</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        يجب إجراء تحاليل دم دورية تحت إشراف طبي لتقييم (وظائف الكلى ووظائف الكبد) بعد التسمم الكيميائي الحاد للتأكد من عدم وجود قصور أو آثار تليف بطيئة التطور في الخلايا الحيوية للجسم.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Medical Expert Safety Tips (Preventive Measures) -->
+        <section class="my-12 glass-card rounded-2xl p-6 md:p-8 border border-slate-800">
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <div class="w-full md:w-2/5 text-center md:text-right">
+                    <div class="inline-flex w-16 h-16 rounded-full bg-shazly/10 text-shazly items-center justify-center text-3xl mb-4 float-animation">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold font-tajawal text-slate-100 mb-3">نصائح الصيدلي الوقائية للبيت</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        الوقاية دائماً خير من العلاج. تذكر أن 90% من حوادث تسمم الأطفال بالمنزل يمكن منعها تماماً إذا تم تطبيق بعض القواعد البسيطة بحزم.
+                    </p>
+                </div>
+                
+                <div class="w-full md:w-3/5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800 flex gap-3">
+                        <span class="text-shazly text-lg mt-1"><i class="fa-solid fa-shield-halved"></i></span>
+                        <div>
+                            <h5 class="font-bold text-sm text-slate-200 mb-1">العبوات الأصلية</h5>
+                            <p class="text-slate-400 text-xs">لا تضع الكيماويات أو المنظفات مطلقاً في زجاجات مياه الشرب أو المشروبات الغازية الفارغة.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800 flex gap-3">
+                        <span class="text-shazly text-lg mt-1"><i class="fa-solid fa-lock"></i></span>
+                        <div>
+                            <h5 class="font-bold text-sm text-slate-200 mb-1">الخزائن المغلقة والمرتفعة</h5>
+                            <p class="text-slate-400 text-xs">احفظ عبوات الغسيل والمبيدات والكلور في أدراج علوية مقفلة تماماً ومحكمة الإغلاق بعيداً عن أيدي الأطفال.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800 flex gap-3">
+                        <span class="text-shazly text-lg mt-1"><i class="fa-solid fa-ban"></i></span>
+                        <div>
+                            <h5 class="font-bold text-sm text-slate-200 mb-1">عدم خلط المنظفات</h5>
+                            <p class="text-slate-400 text-xs">احذر خلط الفلاش مع الكلور، أو الخل مع المنظفات، فهذا التفاعل يُنتج غاز الكلور السام والخانق فوراً.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-900/50 p-4 rounded-xl border border-slate-800 flex gap-3">
+                        <span class="text-shazly text-lg mt-1"><i class="fa-solid fa-tag"></i></span>
+                        <div>
+                            <h5 class="font-bold text-sm text-slate-200 mb-1">تسميات واضحة ومقروءة</h5>
+                            <p class="text-slate-400 text-xs">احرص على بقاء الملصقات التحذيرية على العبوات الأصلية لمعرفة تركيبها الكيميائي عند الطوارئ.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Self Assessment: Test Your Poison Safety Index -->
+        <section class="my-12 glass-card rounded-2xl p-6 md:p-8 border border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950">
+            <h3 class="text-xl font-bold font-tajawal text-slate-100 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-square-poll-vertical text-shazly"></i> قيّم أمان منزلك ضد مخاطر التسمم
+            </h3>
+            <p class="text-slate-400 text-sm mb-6">أجب بنعم أو لا لحساب نقاط السلامة المنزلية لعائلتك:</p>
+            
+            <div class="space-y-4">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 bg-slate-900/40 rounded-xl border border-slate-800/60 gap-4">
+                    <p class="text-sm text-slate-300">1. هل جميع المنظفات والمواد الحارقة مخزنة في أماكن مرتفعة تفوق متناول الأطفال؟</p>
+                    <div class="flex gap-2 w-full sm:w-auto">
+                        <button onclick="answerQuiz(1, true)" id="btn-q1-yes" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-emerald-500 hover:text-emerald-400 transition cursor-pointer">نعم</button>
+                        <button onclick="answerQuiz(1, false)" id="btn-q1-no" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-red-500 hover:text-red-400 transition cursor-pointer">لا</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 bg-slate-900/40 rounded-xl border border-slate-800/60 gap-4">
+                    <p class="text-sm text-slate-300">2. هل تحتفظ دائماً بالسموم والكيماويات في عبواتها الأصلية وترفض نقلها لعلب أخرى؟</p>
+                    <div class="flex gap-2 w-full sm:w-auto">
+                        <button onclick="answerQuiz(2, true)" id="btn-q2-yes" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-emerald-500 hover:text-emerald-400 transition cursor-pointer">نعم</button>
+                        <button onclick="answerQuiz(2, false)" id="btn-q2-no" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-red-500 hover:text-red-400 transition cursor-pointer">لا</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 bg-slate-900/40 rounded-xl border border-slate-800/60 gap-4">
+                    <p class="text-sm text-slate-300">3. هل تحفظ أرقام الطوارئ ومراكز علاج السموم في مكان واضح أو بهاتفك؟</p>
+                    <div class="flex gap-2 w-full sm:w-auto">
+                        <button onclick="answerQuiz(3, true)" id="btn-q3-yes" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-emerald-500 hover:text-emerald-400 transition cursor-pointer">نعم</button>
+                        <button onclick="answerQuiz(3, false)" id="btn-q3-no" class="flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 hover:border-red-500 hover:text-red-400 transition cursor-pointer">لا</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Result Alert Container -->
+            <div id="quiz-result" class="mt-6 p-4 rounded-xl bg-shazly/10 border border-shazly/30 text-shazly text-sm hidden text-center font-bold">
+                <!-- Will be dynamically updated by JS -->
+            </div>
+        </section>
+
+        <!-- Direct Emergency Pharmacy Call to Action Section -->
+        <section class="my-16 text-center bg-gradient-to-r from-shazly/20 to-teal-950/40 p-8 md:p-12 rounded-3xl border border-shazly/30 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-32 h-32 bg-shazly rounded-full blur-[80px] opacity-30"></div>
+            
+            <div class="relative z-10 max-w-2xl mx-auto">
+                <span class="bg-shazly/15 text-shazly border border-shazly/30 text-xs font-bold px-3 py-1.5 rounded-full inline-block mb-4">
+                    <i class="fa-solid fa-headset animate-pulse"></i> استشارات طارئة ومستمرة على مدار 24 ساعة
+                </span>
+                
+                <h3 class="text-2xl md:text-4xl font-black font-tajawal text-white mb-4">
+                    هل تحتاج إلى استشارة طبية فورية؟
+                </h3>
+                
+                <p class="text-slate-300 text-sm md:text-base mb-8">
+                    صيادلة <span class="text-shazly font-bold">صيدلية الشاذلي</span> متواجدون على مدار الساعة للرد على تساؤلاتكم الطبية وتقديم التوجيه العلمي الدقيق والموثوق للتعامل مع أي طارئ صيدلاني أو كيميائي.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <!-- Major WhatsApp CTA Button -->
+                    <a href="https://wa.me/201273457773?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%B7%D8%A8%D9%8A%D8%A9%20%D8%B9%D8%A7%D8%AC%D9%84%D8%A9" 
+                       target="_blank" 
+                       class="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebd57] text-white font-black px-8 py-4 rounded-xl transition-all duration-300 transform hover:scale-105 active:scale-95 shadow-lg shadow-emerald-500/20 text-lg cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-2xl animate-bounce"></i>
+                        <span>تواصل معنا عبر واتساب الصيدلية</span>
+                    </a>
+                    
+                    <!-- Direct Phone Call Button -->
+                    <a href="tel:+201273457773" 
+                       class="w-full sm:w-auto flex items-center justify-center gap-2 bg-slate-900 border border-slate-700 hover:border-shazly text-slate-200 hover:text-white px-6 py-4 rounded-xl transition-all duration-300 text-base cursor-pointer">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>اتصال هاتفي مباشر</span>
+                    </a>
+                </div>
+                
+                <p class="text-xs text-slate-400 mt-4 font-semibold">
+                    رقم الهاتف والواتساب الموحد: <span class="text-shazly font-bold">+20 127 345 7773</span>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="border-t border-slate-900 bg-slate-950/80 py-8 px-4 text-center text-xs text-slate-500 relative z-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <span class="text-shazly text-lg"><i class="fa-solid fa-prescription-bottle-medical"></i></span>
+                <span class="font-bold text-slate-400 font-tajawal">صيدلية الشاذلي الرعاية الطبية الفائقة © 2026</span>
+            </div>
+            <p class="max-w-md text-center md:text-left text-[10px] leading-relaxed text-slate-600">
+                إخلاء مسؤولية: هذا الفلاير مخصص للتوجيه الطارئ والاسترشادي الفوري فقط، ولا يغني بأي شكل من الأشكال عن ضرورة نقل المصاب مباشرة للرعاية الطبية والمتابعة مع مركز علاج السموم المختص.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating Quick Actions (WhatsApp Sticky Button) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
+        <!-- Floating Emergency Call Button -->
+        <a href="tel:123" class="w-12 h-12 rounded-full bg-red-600 hover:bg-red-700 text-white flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all duration-300 shazly-glow cursor-pointer" title="الإسعاف المصري">
+            <i class="fa-solid fa-truck-medical text-lg"></i>
+        </a>
+        <!-- Floating Whatsapp Button -->
+        <a href="https://wa.me/201273457773?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B0%D9%84%D9%8A%D8%8C%20%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%B7%D8%A8%D9%8A%D8%A9%20%D8%B9%D8%A7%D8%AC%D9%84%D8%A9" 
+           target="_blank" 
+           class="w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebd57] text-white flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all duration-300 shazly-glow cursor-pointer" title="تواصل معنا واتساب">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <!-- Custom Interactive JavaScript -->
+    <script>
+        // Tab switching logic for the Emergency Center
+        function switchTab(tabId) {
+            // Get all tab buttons and remove active styles
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active', 'bg-shazly/10', 'border-shazly', 'text-shazly', 'font-bold');
+                btn.classList.add('border-slate-800', 'bg-slate-900/40', 'text-slate-400', 'font-semibold');
+            });
+
+            // Get all tab content elements and hide them
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('block');
+            });
+
+            // Set current tab button to active
+            const activeBtn = document.getElementById('tab-' + tabId);
+            activeBtn.classList.add('active', 'bg-shazly/10', 'border-shazly', 'text-shazly', 'font-bold');
+            activeBtn.classList.remove('border-slate-800', 'bg-slate-900/40', 'text-slate-400', 'font-semibold');
+
+            // Show active tab content
+            const activeContent = document.getElementById('content-' + tabId);
+            activeContent.classList.remove('hidden');
+            activeContent.classList.add('block');
+        }
+
+        // Quiz State tracking
+        const quizAnswers = { 1: null, 2: null, 3: null };
+
+        function answerQuiz(questionNum, isYes) {
+            quizAnswers[questionNum] = isYes;
+
+            // Highlight chosen button
+            const yesBtn = document.getElementById(`btn-q${questionNum}-yes`);
+            const noBtn = document.getElementById(`btn-q${questionNum}-no`);
+
+            if (isYes) {
+                yesBtn.className = "flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border bg-emerald-500/20 border-emerald-500 text-xs text-emerald-400 font-bold transition cursor-pointer";
+                noBtn.className = "flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 transition cursor-pointer";
+            } else {
+                noBtn.className = "flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border bg-red-500/20 border-red-500 text-xs text-red-400 font-bold transition cursor-pointer";
+                yesBtn.className = "flex-1 sm:flex-initial px-4 py-1.5 rounded-lg border border-slate-700 text-xs text-slate-400 transition cursor-pointer";
+            }
+
+            evaluateQuiz();
+        }
+
+        function evaluateQuiz() {
+            // Check if all questions have been answered
+            if (quizAnswers[1] !== null && quizAnswers[2] !== null && quizAnswers[3] !== null) {
+                const yesCount = Object.values(quizAnswers).filter(val => val === true).length;
+                const resultBox = document.getElementById('quiz-result');
+                resultBox.classList.remove('hidden');
+
+                if (yesCount === 3) {
+                    resultBox.className = "mt-6 p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-sm text-center font-bold";
+                    resultBox.innerHTML = `<i class="fa-solid fa-circle-check text-lg mr-1"></i> رائع! منزلك آمن ومؤمّن بالكامل ضد حوادث التسمم الكيميائي. واصل الالتزام بالسلامة!`;
+                } else if (yesCount === 2) {
+                    resultBox.className = "mt-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-400 text-sm text-center font-bold";
+                    resultBox.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-lg mr-1"></i> حذر متوسط! منزلك بحاجة لتعديل بعض الممارسات البسيطة لتجنب أي خطر تسمم كيميائي مفاجئ للأطفال.`;
+                } else {
+                    resultBox.className = "mt-6 p-4 rounded-xl bg-red-500/10 border border-red-500/30 text-red-400 text-sm text-center font-bold";
+                    resultBox.innerHTML = `<i class="fa-solid fa-circle-exclamation text-lg mr-1"></i> انتبه! هناك ثغرات خطيرة في تخزين وحفظ المواد الكيميائية بالمنزل. نوصيك باتباع الإرشادات الوقائية الواردة بأعلى فوراً!`;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
